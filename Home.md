@@ -22,8 +22,8 @@ Now you can use the library like this:<br/>
 `public class MainViewModel : INotifyPropertyChanged`<br/>
 `{`<br/>
  &emsp;&emsp;`public event PropertyChangedEventHandler PropertyChanged;`<br/><br/>
- &emsp;&emsp;`private static QtPropertyObserver<MainWindowViewModel> m_PropertyObserver =`<br/>
- &emsp;&emsp; `new QtPropertyObserver<MainWindowViewModel>();`<br/><br/>
+ &emsp;&emsp;`private static QtPropertyObserver<MainViewModel> m_PropertyObserver =`<br/>
+ &emsp;&emsp; `new QtPropertyObserver<MainViewModel>();`<br/><br/>
  &emsp;&emsp;`public string Value { get; set; }`<br/>
 <br/>`}`<br/>
 
